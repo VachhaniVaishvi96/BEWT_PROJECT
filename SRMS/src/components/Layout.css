@@ -1,0 +1,17 @@
+.app-layout {
+  display: flex;
+}
+
+/* Shift content because sidebar is fixed */
+.main-content {
+  margin-left: 260px;      /* EXACT SIDEBAR WIDTH */
+  width: 1260px;
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 24px;
+}
+
+/* Prevent scroll bug */
+body {
+  overflow-x: hidden;
+}

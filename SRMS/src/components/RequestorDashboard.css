@@ -1,0 +1,117 @@
+/* Sidebar Guard */
+.main-content-container {
+  
+    padding: 30px 45px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Header Styles */
+.breadcrumb-text { font-weight: 600; color: #334155; }
+.search-wrapper { position: relative; }
+.search-wrapper i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+}
+.top-search {
+    background-color: #eff2f5 !important;
+    border: none !important;
+    border-radius: 8px;
+    padding-left: 38px;
+    width: 280px;
+}
+
+/* Metric Cards */
+.stat-card {
+    border-radius: 12px;
+    padding: 24px;
+    color: white;
+    border: none;
+}
+.card-blue { background: linear-gradient(135deg, #0d6efd, #0b5ed7); }
+.card-orange { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.card-purple { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
+.card-green { background: linear-gradient(135deg, #10b981, #059669); }
+
+.stat-icon-container {
+    background: rgba(255, 255, 255, 0.2);
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+/* Priority Spacing Fix */
+.priority-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Moves the text away from the icon */
+    font-weight: 600;
+}
+.prio-high { color: #ef4444; }
+.prio-medium { color: #f59e0b; }
+.prio-low { color: #10b981; }
+
+/* Action Icon Spacing Fix */
+.action-button-group {
+    display: flex;
+    gap: 18px; /* Specifically moves the Edit and Delete icons apart */
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-action-icon {
+    background: transparent;
+    border: none;
+    color: #64748b;
+    font-size: 1.1rem;
+    padding: 4px;
+    transition: 0.2s;
+}
+.btn-action-icon.edit:hover { color: #1a233a; }
+.btn-action-icon.delete:hover { color: #ef4444; }
+
+/* General Table/Card Styling */
+.page-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    padding: 28px;
+}
+.card-main-title { font-weight: 700; color: #0f172a; }
+.btn-navy {
+    background-color: #1a233a;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.status-pill {
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+.pill-in-progress { background: #eff6ff; color: #1d4ed8; border: 1px solid #dbeafe; }
+.pill-pending { background: #fff7ed; color: #c2410c; border: 1px solid #ffedd5; }
+.pill-completed { background: #f0fdf4; color: #15803d; border: 1px solid #dcfce7; }
+
+.custom-ui-table thead th {
+    background-color: #fcfdfe;
+    color: #475569;
+    font-weight: 600;
+    padding: 18px 15px;
+    border-bottom: 1px solid #f1f5f9;
+}
+.custom-ui-table tbody td {
+    padding: 18px 15px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f5f9;
+}

@@ -1,0 +1,162 @@
+/* Page Layout */
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f4f7fb, #e9eff6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Card */
+.login-card {
+  background: #ffffff;
+  width: 420px;
+  padding: 35px 40px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.login-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.logo-circle {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 10px;
+  background: #2f80ed;
+  color: white;
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-header h2 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.login-header span {
+  color: #2f80ed;
+}
+
+.login-header p {
+  font-size: 13px;
+  color: #666;
+  margin-top: 5px;
+}
+
+/* Role Section */
+.role-section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.role-btn {
+  border: 1px solid #dce3ee;
+  background: #f9fbff;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.role-btn:hover {
+  background: #eef4ff;
+  border-color: #2f80ed;
+}
+
+.role-btn.active {
+  background: #2f80ed;
+  color: white;
+  border-color: #2f80ed;
+}
+
+/* Form */
+.login-form {
+  margin-top: 15px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #dce3ee;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: #2f80ed;
+  box-shadow: 0 0 0 2px rgba(47, 128, 237, 0.15);
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 11px;
+  background: #2f80ed;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #2567c9;
+}
+
+/* Footer */
+.login-footer {
+  text-align: center;
+  margin-top: 14px;
+}
+
+.login-footer a {
+  font-size: 13px;
+  color: #2f80ed;
+  text-decoration: none;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
